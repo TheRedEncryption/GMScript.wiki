@@ -1,6 +1,6 @@
 ## [Welcome](Home)
 <details open>
-<summary>Classes</summary>
+<summary style="font-size:20px">Classes</summary>
 
 - [Game](Game)
 </details>
