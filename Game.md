@@ -8,6 +8,7 @@
 - canvas
 - scenes
 - currentScene
+- left, right, top, and bottom
 </td>
 <td>
 
