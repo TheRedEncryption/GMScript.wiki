@@ -2,5 +2,5 @@
 <details open>
 <summary>Classes</summary>
 
-- [Game](Game)
+- [Game](https://github.com/TheRedEncryption/GMScript/wiki/Game)
 </details>
