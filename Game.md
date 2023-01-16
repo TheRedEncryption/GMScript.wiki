@@ -1,0 +1,40 @@
+###### Represents a game
+
+<table>
+<tr>
+<td>
+
+### [Properties](#properties)
+- canvas
+- scenes
+- currentScene
+</td>
+<td>
+
+### [Methods](#methods)
+- createCanvas
+- createScene
+- updateScene
+</td>
+</tr>
+</table>
+
+### Properties
+**.canvas**
+###### The HTML canvas the game is being played on.
+###### Type: [HTMLCanvasElement](https://developer.mozilla.org/en-US/docs/Web/API/HTMLCanvasElement)
+**.scenes**
+###### The scenes array containing all game scenes.
+###### Type: [Scene](Scene)
+**.currentScene** 
+###### returns the Scene object the game is currently showing
+
+### Methods
+**.createCanvas()**
+###### Creates a default canvas for the Game object
+###### Returns: [HTMLCanvasElement](https://developer.mozilla.org/en-US/docs/Web/API/HTMLCanvasElement)
+**.createScene()**
+###### Creates a default, undefined Scene object
+###### Returns: [[Scene]](Scene)
+**.updateScene()** 
+###### Updates the current scene in the Game object
