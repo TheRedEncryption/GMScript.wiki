@@ -2,5 +2,5 @@
 <details open>
 <summary>Classes</summary>
 <br>
-[Game](Game)
+- [Game](Game)
 </details>
