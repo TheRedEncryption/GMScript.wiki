@@ -1,1 +1,1 @@
-Welcome to the GMScript wiki!
+Welcome to the GMScript documentation!
