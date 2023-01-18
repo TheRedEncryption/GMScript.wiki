@@ -17,6 +17,7 @@
 - createCanvas
 - createScene
 - updateScene
+- onStep
 </td>
 </tr>
 </table>
@@ -44,3 +45,5 @@
 ###### Returns: [[Scene]](Scene)
 **.updateScene()** 
 ###### Updates the current scene in the Game object
+**.onStep(function, stepsPerSecond)** 
+###### Runs the provided function a set amount of times per second
