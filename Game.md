@@ -9,6 +9,7 @@
 - scenes
 - currentScene
 - left, right, top, and bottom
+- backgroundColor
 </td>
 <td>
 
@@ -28,7 +29,11 @@
 ###### The scenes array containing all game scenes.
 ###### Type: [Scene](Scene)
 **.currentScene** 
-###### returns the Scene object the game is currently showing
+###### the Scene object the game is currently showing
+**.left, .top, .right, .bottom** 
+###### the left, top, right, or bottom of the canvas
+**.backgroundColor** 
+###### the background color of the canvas
 
 ### Methods
 **.createCanvas()**
